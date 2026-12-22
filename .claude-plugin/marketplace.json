@@ -1,0 +1,5 @@
+{
+  "name": "silver-light",
+  "owner": { "name": "fahadalsharqawi" },
+  "plugins": [{ "name": "silver-light", "source": "./" }]
+}
